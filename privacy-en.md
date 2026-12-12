@@ -1,6 +1,6 @@
-# Sayfa Privacy Policy
+# Livero Privacy Policy
 
-**App:** Sayfa (Android) · **Developer:** Doctor OC Apps
+**App:** Livero (Android) · **Developer:** Doctor OC Apps
 **Effective date:** December 12, 2026
 **Contact:** [doctoroc.apps@outlook.com](mailto:doctoroc.apps@outlook.com)
 
@@ -8,7 +8,7 @@
 
 ## In short
 
-Sayfa does not ask you to create an account. Your books, notes and reading history stay on your phone. The internet is used only for the purposes listed below. Sections marked "where offered" apply to versions that include ads or Pro features.
+Livero does not ask you to create an account. Your books, notes and reading history stay on your phone. The internet is used only for the purposes listed below.
 
 ## Information stored on your phone
 
@@ -33,17 +33,13 @@ Translation and text recognition (OCR) for scanned PDFs run on your phone with G
 - **Spelling (text cleanup):** words are passed to the spell checker on your phone.
 - **Dictionary, sharing and the translation website link:** when you tap them, the selected text or note goes to the app you choose.
 
-## Ads (where offered)
+## Ads
 
-The free version may show banner, app-open and rewarded ads through Google AdMob. Google's SDK may collect IP address, advertising ID and other device identifiers, app interactions and performance data for ad delivery, measurement, fraud prevention and diagnostics, and may share them with advertising partners. Your books and notes are not sent for advertising. Where required, Google's consent screen (UMP) is shown, and you can change your choice in Settings. You can reset or delete your advertising ID in Android settings. Details: [Mobile Ads data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure).
+In free use the app shows banner, app-open and rewarded ads through Google AdMob. Watching a rewarded ad is optional and gives 3 hours without ads. Google's SDK may collect IP address, advertising ID and other device identifiers, app interactions and performance data for ad delivery, measurement, fraud prevention and diagnostics, and may share them with advertising partners. Your books and notes are not sent for advertising. Where required, Google's consent screen (UMP) is shown, and you can change your choice in Settings. You can reset or delete your advertising ID in Android settings. Details: [Mobile Ads data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure).
 
-## Purchases (where offered)
+## Purchases
 
-Subscriptions are handled by Google Play. We do not receive your card or bank details. To verify your subscription and count your usage quota, a purchase token and a random app identifier are sent to our server (hosted on Google Cloud).
-
-## AI translation and narration (Pro, where offered)
-
-These features are optional and ask for your consent before first use. Only the text you ask to have translated or read is sent, encrypted, through our server to the Google Gemini API. We use the paid API; under it Google does not use the submitted text to improve its products, and may log it for a limited period to detect misuse ([Gemini API terms](https://ai.google.dev/gemini-api/terms)). Our server does not keep your text; generated audio may be kept on your phone so you can replay it. Do not send documents containing personal or confidential information to these features.
+The Livero Pro subscription removes ads and is handled by Google Play. We do not receive your card or bank details. The app asks Google Play on your phone whether your subscription is active; we run no server and the app sends us no purchase information. As with every app developer, Google Play makes order records (such as order number, product, amount and country) available to us.
 
 ## Permissions
 
@@ -51,7 +47,7 @@ Internet and network state (the uses above), notifications (reading reminder), f
 
 ## Retention and deletion
 
-Data on your phone stays until you delete it or uninstall the app. You can clear app data in Android settings. Purchase and quota records are kept as long as needed to run the subscription and meet legal obligations; write to us to request deletion.
+Data on your phone stays until you delete it or uninstall the app. You can clear app data in Android settings. If you email us, we keep the correspondence as long as needed to answer you; you can ask us to delete it. Order records are kept in Google Play for as long as Google and legal obligations require.
 
 ## Security and international transfers
 
@@ -63,7 +59,7 @@ Depending on your local law you may have rights to access, correct, delete or ob
 
 ## Children
 
-Sayfa is a general-purpose reading app and is not directed at children under 13.
+Livero is a general-purpose reading app and is not directed at children under 13.
 
 ## Changes
 

@@ -1,4 +1,4 @@
-# Sayfa — Yasal bilgiler / Legal
+# Livero — Yasal bilgiler / Legal
 
 Android için e-kitap ve belge okuyucu. / An e-book and document reader for Android.
 

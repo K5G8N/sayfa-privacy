@@ -2,7 +2,7 @@
 
 [Ana sayfa / Home](index.md)
 
-Sayfa şu bileşenleri kullanır / Sayfa uses these components:
+Livero şu bileşenleri kullanır / Livero uses these components:
 
 | Bileşen / Component | Lisans / License |
 |---|---|
@@ -13,5 +13,10 @@ Sayfa şu bileşenleri kullanır / Sayfa uses these components:
 | [PdfBox-Android](https://github.com/TomRoush/PdfBox-Android) | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | [Bouncy Castle](https://www.bouncycastle.org/) | [Bouncy Castle License](https://www.bouncycastle.org/license.html) |
 | Google ML Kit (translation, text recognition) | [ML Kit Terms](https://developers.google.com/ml-kit/terms) |
+| Google Mobile Ads SDK, User Messaging Platform | [AdMob terms](https://developers.google.com/admob/terms) |
+| Google Play Billing Library | [Android SDK License](https://developer.android.com/studio/terms) |
+| OpenDyslexic © Abelardo Gonzalez | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| Accessible DfA © Orange | [SIL OFL 1.1](https://openfontlicense.org/) |
+| iA Duospace (IBM Plex) | [SIL OFL 1.1](https://openfontlicense.org/) |
 
 Her bileşenin telif hakkı kendi sahiplerine aittir. / Each component is the copyright of its respective owners.
